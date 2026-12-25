@@ -1,18 +1,19 @@
 ### Prisme
 
-AI Agent & Film Engineering. Building self-evolving agent skills, zero-dependency rehearsal engines, and frame-exact media tooling.
+AI Agent Engineer across **B2B Cross-Border Commerce** and **Film Production**. Building B2B independent sites, trade-operations agents, self-evolving agent skills, and frame-exact media tooling.
 
 ---
 
 #### Focus
 
-- **Self-evolving agent memory** — versioned field logs (`v1 → v2 → v3`) that recall stage-relevant scars before shooting, capture verified findings after feedback, and overturn stale rules when counter-examples appear.
-- **Deterministic pre-production rehearsal** — computing 3D camera frustums, sightline occlusion, hand/dialogue timing stress, and single-take backup collisions before spending generation credits.
-- **Honest media forensics** — blind screening packs stripped of director's notes, display-order frame evidence, VFR timestamp checks, and unintended cut detection.
+- **B2B independent site engineering** — High-conversion global B2B web architecture, technical SEO, structured catalog/spec systems, and verifiable visual & performance pipelines.
+- **Cross-border trade-ops agents** — Operational AI agents for B2B independent sites: multilingual content & product workflows, inquiry conversion, site diagnostics, and automated publishing loops.
+- **Self-evolving agent memory** — Versioned field logs (`v1 → v2 → v3`) that recall stage-relevant lessons before execution, capture verified findings after feedback, and overturn stale rules when counter-examples appear.
+- **Film rehearsal & media forensics** — Zero-dependency 3D camera blocking, timing stress tests, single-take backup solvers, and blind review gates for independent film production.
 
 ---
 
-#### Featured Project
+#### Featured Open-Source
 
 **[humanistic-microfilm](https://github.com/zhj1351927840-lang/humanistic-microfilm)** — A self-evolving film & independent short-film directing Agent Skill.
 
@@ -31,4 +32,4 @@ node install.mjs --target all-cn --global
 
 ---
 
-<sub>Refracting raw ideas into falsifiable films and tools that remember what broke.</sub>
+<sub>Refracting complex workflows into B2B commerce systems, operational agents, and tools that remember what broke.</sub>
